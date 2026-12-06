@@ -1478,7 +1478,187 @@ aisle&lt;/p&gt;
 &lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-fallback" data-lang="fallback"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;soil boil
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;</description></item><item><title>Ffmpeg</title><link>https://boryswu.github.io/p/ffmpeg/</link><pubDate>Mon, 26 Oct 2026 19:37:55 +0800</pubDate><guid>https://boryswu.github.io/p/ffmpeg/</guid><description>&lt;h1 id="1只修改音频音量不重新编码视频"&gt;1只修改音频音量，不重新编码视频
+&lt;/div&gt;&lt;h1 id="what-are-syllable-division-rules"&gt;What Are Syllable Division Rules?
+&lt;/h1&gt;&lt;p&gt;Syllable division rules are a set of guidelines that tell readers where to break a
+multisyllabic word into its individual syllables. Every syllable contains exactly one
+vowel sound, and the consonants surrounding that vowel determine where the split
+happens. These rules are rooted in the Orton-Gillingham approach and are a core part of
+structured literacy instruction.&lt;/p&gt;
+&lt;p&gt;The reason these rules matter so much is that the place where you divide a word directly
+affects how you pronounce the vowels. A vowel in a closed syllable (one that ends in a
+consonant) usually makes a short sound. A vowel in an open syllable (one that ends in a
+vowel) usually makes a long sound. So syllable division is not just about breaking words
+apart. It is about reading them with the correct vowel sounds.&lt;/p&gt;
+&lt;p&gt;Before teaching syllable division patterns, students should already understand the six
+syllable types: closed, open, vowel-consonant-e, vowel team, consonant-le, and
+r-controlled. Knowing these types helps students identify what kind of syllable they are
+looking at after they make the split.&lt;/p&gt;
+&lt;h1 id="the-vccv-pattern-vowel-consonant-consonant-vowel"&gt;The VCCV Pattern (Vowel-Consonant-Consonant-Vowel)
+&lt;/h1&gt;&lt;p&gt;The VCCV pattern is the most common syllable division pattern and the one most teachers introduce first. When two consonants appear between two vowels, you divide between the two consonants.&lt;/p&gt;
+&lt;p&gt;The rule: Split between the two consonants. This creates two closed syllables, and both vowels typically make their short sounds.&lt;/p&gt;
+&lt;h2 id="vccv-examples"&gt;VCCV Examples
+&lt;/h2&gt;&lt;pre&gt;&lt;code&gt;rabbit = rab / bit
+napkin = nap / kin
+basket = bas / ket
+helmet = hel / met
+sunset = sun / set
+pencil = pen / cil
+kitten = kit / ten
+muffin = muf / fin
+picnic = pic / nic
+pumpkin = pump / kin
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id="important-exception-consonant-digraphs-and-blends"&gt;Important Exception: Consonant Digraphs and Blends
+&lt;/h2&gt;&lt;p&gt;There is one important exception to the VCCV rule. If the two consonants form a digraph (like “th,” “sh,” “ch,” “ph,” or “wh”) or a blend that cannot be separated (like “tr,” “bl,” “cr”), you keep them together and do not split between them. Digraphs represent one sound, so splitting them would break the word.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;gopher = go / pher (the “ph” stays together)
+mother = moth / er (the “th” stays together)
+secret = se / cret (the “cr” blend stays together)
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h1 id="the-vcv-pattern-vowel-consonant-vowel"&gt;The VCV Pattern (Vowel-Consonant-Vowel)
+&lt;/h1&gt;&lt;p&gt;The VCV pattern occurs when only one consonant sits between two vowels. This pattern is trickier than VCCV because you have two options for where to split, and you need to try both to see which one produces a real word.&lt;/p&gt;
+&lt;h2 id="vcv-option-1-split-before-the-consonant-open-syllable-first"&gt;VCV Option 1: Split Before the Consonant (Open Syllable First)
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;The rule:&lt;/strong&gt; Try dividing before the consonant first. This leaves the first syllable open, meaning the vowel makes its long sound.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;robot&lt;/strong&gt; = ro / bot&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;music&lt;/strong&gt; = mu / sic&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;pilot&lt;/strong&gt; = pi / lot&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;tiger&lt;/strong&gt; = ti / ger&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;silent&lt;/strong&gt; = si / lent&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;frozen&lt;/strong&gt; = fro / zen&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;bacon&lt;/strong&gt; = ba / con&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;student&lt;/strong&gt; = stu / dent&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In each of these examples, the first syllable ends in a vowel (open syllable), and the vowel makes its long sound. Teachers often call this the “first division” because you try this split first.&lt;/p&gt;
+&lt;h2 id="vcv-option-2-split-after-the-consonant-closed-syllable-first"&gt;VCV Option 2: Split After the Consonant (Closed Syllable First)
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;The rule:&lt;/strong&gt; If splitting before the consonant does not produce a word you recognize, try dividing after the consonant instead. This closes the first syllable and gives the vowel a short sound.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;cabin&lt;/strong&gt; = cab / in&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;lemon&lt;/strong&gt; = lem / on&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;river&lt;/strong&gt; = riv / er&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;planet&lt;/strong&gt; = plan / et&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;camel&lt;/strong&gt; = cam / el&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;robin&lt;/strong&gt; = rob / in&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;visit&lt;/strong&gt; = vis / it&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id="the-vcccv-pattern-vowel-consonant-consonant-consonant-vowel"&gt;The VCCCV Pattern (Vowel-Consonant-Consonant-Consonant-Vowel)
+&lt;/h1&gt;&lt;p&gt;The VCCCV pattern shows up when three consonants sit between two vowels. The question with this pattern is always: where do three consonants split? The answer depends on whether any of those consonants form a digraph or blend.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The rule:&lt;/strong&gt; Look for digraphs and blends within the three consonants. Keep digraphs and blends together, and split the remaining consonant away from them.&lt;/p&gt;
+&lt;h2 id="vcccv-examples"&gt;VCCCV Examples
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;pumpkin&lt;/strong&gt; = pump / kin (split after the “mp,” before the “k”)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;subtract&lt;/strong&gt; = sub / tract (the “tr” blend stays together)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;pilgrim&lt;/strong&gt; = pil / grim (the “gr” blend stays together)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;complex&lt;/strong&gt; = com / plex (the “pl” blend stays together)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;hundred&lt;/strong&gt; = hun / dred (the “dr” blend stays together)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;dolphin&lt;/strong&gt; = dol / phin (the “ph” digraph stays together)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;monster&lt;/strong&gt; = mon / ster (the “st” blend stays together)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;sandwich&lt;/strong&gt; = sand / wich (the “ch” digraph stays together)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id="the-vv-pattern-vowel-vowel"&gt;The VV Pattern (Vowel-Vowel)
+&lt;/h1&gt;&lt;p&gt;The VV pattern occurs when two vowels are next to each other but belong to different syllables. This is different from a vowel team, where two vowels work together to make one sound (like “ea” in “team” or “oa” in “boat”). In a VV pattern, each vowel makes its own sound in its own syllable.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The rule:&lt;/strong&gt; When two vowels are adjacent but do not form a vowel team or diphthong, divide between them. Each vowel becomes the nucleus of its own syllable.&lt;/p&gt;
+&lt;h2 id="vv-examples"&gt;VV Examples
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;lion&lt;/strong&gt; = li / on&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;diet&lt;/strong&gt; = di / et&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;poem&lt;/strong&gt; = po / em&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;cruel&lt;/strong&gt; = cru / el&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;riot&lt;/strong&gt; = ri / ot&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;create&lt;/strong&gt; = cre / ate&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;idea&lt;/strong&gt; = i / de / a&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;reality&lt;/strong&gt; = re / al / i / ty&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id="the-consonant-le-pattern"&gt;The Consonant-le Pattern
+&lt;/h1&gt;&lt;p&gt;The consonant-le pattern (often written as C-le or Cle) appears at the end of words and is one of the &lt;a class="link" href="https://pridereadingprogram.com/6-syllable-types-complete-guide/" target="_blank" rel="noopener"
+&gt;six syllable types&lt;/a&gt;. It has its own division rule that students should learn alongside the other patterns.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The rule:&lt;/strong&gt; Count back three letters from the end of the word. The consonant plus “le” forms the last syllable.&lt;/p&gt;
+&lt;h2 id="consonant-le-examples"&gt;Consonant-le Examples
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;table&lt;/strong&gt; = ta / ble&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;puzzle&lt;/strong&gt; = puz / zle&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;candle&lt;/strong&gt; = can / dle&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;simple&lt;/strong&gt; = sim / ple&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;turtle&lt;/strong&gt; = tur / tle&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;apple&lt;/strong&gt; = ap / ple&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;bubble&lt;/strong&gt; = bub / ble&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;stumble&lt;/strong&gt; = stum / ble&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id="dividing-words-with-prefixes-and-suffixes"&gt;Dividing Words with Prefixes and Suffixes
+&lt;/h1&gt;&lt;p&gt;Words with prefixes and suffixes follow a straightforward rule: split the prefix or suffix from the base word first. Prefixes and suffixes are meaningful word parts that always stay together as their own syllable (or syllables).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The rule:&lt;/strong&gt; Separate the prefix and suffix from the root word. Then apply VCCV, VCV, or other patterns to divide the remaining base word if needed.&lt;/p&gt;
+&lt;h2 id="prefix-examples"&gt;Prefix Examples
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;undo&lt;/strong&gt; = un / do&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;replay&lt;/strong&gt; = re / play&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;prepaid&lt;/strong&gt; = pre / paid&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;miscount&lt;/strong&gt; = mis / count&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;dislike&lt;/strong&gt; = dis / like&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;unfriendly&lt;/strong&gt; = un / friend / ly&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="suffix-examples"&gt;Suffix Examples
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;careful&lt;/strong&gt; = care / ful&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;teacher&lt;/strong&gt; = teach / er&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;jumping&lt;/strong&gt; = jump / ing&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;darkness&lt;/strong&gt; = dark / ness&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;beautiful&lt;/strong&gt; = beau / ti / ful&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;unhelpful&lt;/strong&gt; = un / help / ful&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id="quick-reference-syllable-division-rules-at-a-glance"&gt;Quick Reference: Syllable Division Rules at a Glance
+&lt;/h1&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;Pattern&lt;/th&gt;
+&lt;th style="text-align: left"&gt;Rule&lt;/th&gt;
+&lt;th style="text-align: left"&gt;Example&lt;/th&gt;
+&lt;th style="text-align: left"&gt;Division&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;VCCV&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Split between the two consonants&lt;/td&gt;
+&lt;td style="text-align: left"&gt;rabbit&lt;/td&gt;
+&lt;td style="text-align: left"&gt;rab / bit&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;VCV (open first)&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Split before the consonant&lt;/td&gt;
+&lt;td style="text-align: left"&gt;robot&lt;/td&gt;
+&lt;td style="text-align: left"&gt;ro / bot&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;VCV (closed first)&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Split after the consonant&lt;/td&gt;
+&lt;td style="text-align: left"&gt;cabin&lt;/td&gt;
+&lt;td style="text-align: left"&gt;cab / in&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;VCCCV&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Keep blends/digraphs together&lt;/td&gt;
+&lt;td style="text-align: left"&gt;pumpkin&lt;/td&gt;
+&lt;td style="text-align: left"&gt;pump / kin&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;VV&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Split between the two vowels&lt;/td&gt;
+&lt;td style="text-align: left"&gt;lion&lt;/td&gt;
+&lt;td style="text-align: left"&gt;li / on&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Consonant-le&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Count back three from the end&lt;/td&gt;
+&lt;td style="text-align: left"&gt;table&lt;/td&gt;
+&lt;td style="text-align: left"&gt;ta / ble&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Prefix/Suffix&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Separate affix from base word&lt;/td&gt;
+&lt;td style="text-align: left"&gt;undo&lt;/td&gt;
+&lt;td style="text-align: left"&gt;un / do&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;</description></item><item><title>Ffmpeg</title><link>https://boryswu.github.io/p/ffmpeg/</link><pubDate>Mon, 26 Oct 2026 19:37:55 +0800</pubDate><guid>https://boryswu.github.io/p/ffmpeg/</guid><description>&lt;h1 id="1只修改音频音量不重新编码视频"&gt;1只修改音频音量，不重新编码视频
 &lt;/h1&gt;&lt;p&gt;&lt;code&gt;ffmpeg -i input.mp4 -filter:a &amp;quot;volume=2.0&amp;quot; -c:v copy output.mp4&lt;/code&gt;&lt;/p&gt;
 &lt;h1 id="2微信upload出现0s视频提示"&gt;2微信upload出现0S视频提示
 &lt;/h1&gt;&lt;h3 id="ffprobe检查"&gt;ffprobe检查
