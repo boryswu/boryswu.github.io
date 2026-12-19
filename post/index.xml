@@ -1,4 +1,117 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on BorysWu</title><link>https://boryswu.github.io/post/</link><description>Recent content in Posts on BorysWu</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>BorysWu</copyright><lastBuildDate>Mon, 16 Nov 2026 16:56:16 +0800</lastBuildDate><atom:link href="https://boryswu.github.io/post/index.xml" rel="self" type="application/rss+xml"/><item><title>Toolbox</title><link>https://boryswu.github.io/p/toolbox/</link><pubDate>Mon, 16 Nov 2026 16:56:16 +0800</pubDate><guid>https://boryswu.github.io/p/toolbox/</guid><description>&lt;h2 id="diagram"&gt;Diagram
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on BorysWu</title><link>https://boryswu.github.io/post/</link><description>Recent content in Posts on BorysWu</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>BorysWu</copyright><lastBuildDate>Sat, 19 Dec 2026 14:38:34 +0800</lastBuildDate><atom:link href="https://boryswu.github.io/post/index.xml" rel="self" type="application/rss+xml"/><item><title>Math</title><link>https://boryswu.github.io/p/math/</link><pubDate>Sat, 19 Dec 2026 14:38:34 +0800</pubDate><guid>https://boryswu.github.io/p/math/</guid><description>&lt;h2 id="eigenvectors"&gt;Eigenvectors
+&lt;/h2&gt;&lt;p&gt;&lt;img src="https://boryswu.github.io/p/math/Eigenvectors.gif"
+width="300"
+height="300"
+srcset="https://boryswu.github.io/p/math/Eigenvectors_hu_bca330a2ba884280.gif 480w, https://boryswu.github.io/p/math/Eigenvectors_hu_eb276b5c702aa665.gif 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="100"
+data-flex-basis="240px"
+&gt;&lt;/p&gt;
+&lt;h2 id="分数"&gt;分数
+&lt;/h2&gt;&lt;p&gt;&lt;img src="https://boryswu.github.io/p/math/numerator.jpg"
+width="759"
+height="466"
+srcset="https://boryswu.github.io/p/math/numerator_hu_c58738541ffd6f78.jpg 480w, https://boryswu.github.io/p/math/numerator_hu_87d50c3539b7846d.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="162"
+data-flex-basis="390px"
+&gt;&lt;/p&gt;
+&lt;h2 id="三角函数"&gt;三角函数
+&lt;/h2&gt;&lt;p&gt;&lt;img src="https://boryswu.github.io/p/math/tranglef1.jpg"
+width="554"
+height="315"
+srcset="https://boryswu.github.io/p/math/tranglef1_hu_644b209d3f216f65.jpg 480w, https://boryswu.github.io/p/math/tranglef1_hu_1211c35453e374a9.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="175"
+data-flex-basis="422px"
+&gt;
+&lt;img src="https://boryswu.github.io/p/math/tranglef2.jpg"
+width="692"
+height="367"
+srcset="https://boryswu.github.io/p/math/tranglef2_hu_2b6e873bcce7f887.jpg 480w, https://boryswu.github.io/p/math/tranglef2_hu_bf0b6e4d5cae5d02.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="188"
+data-flex-basis="452px"
+&gt;
+&lt;img src="https://boryswu.github.io/p/math/tranglef3.jpg"
+width="692"
+height="259"
+srcset="https://boryswu.github.io/p/math/tranglef3_hu_27182723f9ce3e22.jpg 480w, https://boryswu.github.io/p/math/tranglef3_hu_f4bcedf3dd436fc6.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="267"
+data-flex-basis="641px"
+&gt;
+&lt;img src="https://boryswu.github.io/p/math/tranglef4.jpg"
+width="692"
+height="367"
+srcset="https://boryswu.github.io/p/math/tranglef4_hu_d8d72c881db50bd7.jpg 480w, https://boryswu.github.io/p/math/tranglef4_hu_88b1a01262b35393.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="188"
+data-flex-basis="452px"
+&gt;
+&lt;img src="https://boryswu.github.io/p/math/tranglef5.jpg"
+width="692"
+height="257"
+srcset="https://boryswu.github.io/p/math/tranglef5_hu_d819922596bfaf7c.jpg 480w, https://boryswu.github.io/p/math/tranglef5_hu_298d1def5615053c.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="269"
+data-flex-basis="646px"
+&gt;
+&lt;img src="https://boryswu.github.io/p/math/tranglef6.jpg"
+width="669"
+height="422"
+srcset="https://boryswu.github.io/p/math/tranglef6_hu_25c6d3109a7a85cf.jpg 480w, https://boryswu.github.io/p/math/tranglef6_hu_a2729561576cd575.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="158"
+data-flex-basis="380px"
+&gt;&lt;/p&gt;
+&lt;h2 id="正切函数"&gt;正切函数
+&lt;/h2&gt;&lt;p&gt;&lt;img src="https://boryswu.github.io/p/math/arc_func.jpg"
+width="415"
+height="194"
+srcset="https://boryswu.github.io/p/math/arc_func_hu_9888c1264e140479.jpg 480w, https://boryswu.github.io/p/math/arc_func_hu_cc35059622d6f9c.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="213"
+data-flex-basis="513px"
+&gt;
+&lt;img src="https://boryswu.github.io/p/math/tan_f.jpg"
+width="1122"
+height="768"
+srcset="https://boryswu.github.io/p/math/tan_f_hu_10fa836c0e11f8b9.jpg 480w, https://boryswu.github.io/p/math/tan_f_hu_a61a0784e13a8f44.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="146"
+data-flex-basis="350px"
+&gt;&lt;/p&gt;
+&lt;h2 id="三角函数的正交性"&gt;三角函数的正交性
+&lt;/h2&gt;&lt;p&gt;&lt;img src="https://boryswu.github.io/p/math/triangle_cross.jpg"
+width="692"
+height="125"
+srcset="https://boryswu.github.io/p/math/triangle_cross_hu_9ef182eba3864e4b.jpg 480w, https://boryswu.github.io/p/math/triangle_cross_hu_f5db1adc9d387e4e.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="553"
+data-flex-basis="1328px"
+&gt;&lt;/p&gt;
+&lt;h2 id="对数"&gt;对数
+&lt;/h2&gt;&lt;p&gt;&lt;img src="https://boryswu.github.io/p/math/log_f.jpg"
+width="554"
+height="474"
+srcset="https://boryswu.github.io/p/math/log_f_hu_4ddfd4ff38d85cc5.jpg 480w, https://boryswu.github.io/p/math/log_f_hu_105dec6c6d6374de.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="116"
+data-flex-basis="280px"
+&gt;&lt;/p&gt;</description></item><item><title>Toolbox</title><link>https://boryswu.github.io/p/toolbox/</link><pubDate>Mon, 16 Nov 2026 16:56:16 +0800</pubDate><guid>https://boryswu.github.io/p/toolbox/</guid><description>&lt;h2 id="diagram"&gt;Diagram
 &lt;/h2&gt;&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
 &lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt; 1
